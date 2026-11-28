@@ -756,7 +756,7 @@ dependencies = [
 
 [[package]]
 name = "eyepiece-av"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "bindgen",
  "eyepiece-capture",
@@ -767,7 +767,7 @@ dependencies = [
 
 [[package]]
 name = "eyepiece-capture"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "ashpd",
  "eyepiece-link",
@@ -781,7 +781,7 @@ dependencies = [
 
 [[package]]
 name = "eyepiece-link"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "libc",
  "nusb",
@@ -792,7 +792,7 @@ dependencies = [
 
 [[package]]
 name = "eyepiece-pc"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "axum",
  "clap",
@@ -819,7 +819,7 @@ dependencies = [
 
 [[package]]
 name = "eyepiece-xr"
-version = "0.3.0"
+version = "0.4.0"
 
 [[package]]
 name = "fastrand"
