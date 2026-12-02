@@ -6,6 +6,7 @@
   import { errorHelp } from "$lib/error-help";
   import LogPanel from "$lib/components/LogPanel.svelte";
   import OverviewPanel from "$lib/components/OverviewPanel.svelte";
+  import ReceivePanel from "$lib/components/ReceivePanel.svelte";
   import GogglesPanel from "$lib/components/GogglesPanel.svelte";
   import SettingsPanel from "$lib/components/SettingsPanel.svelte";
   import StatisticsPanel from "$lib/components/StatisticsPanel.svelte";
@@ -34,7 +35,7 @@
     type PreviewSettings,
   } from "$lib/ui-preferences";
 
-  const tabs = ["Overview", "Goggles", "Statistics", "Compare", "Settings", "Log"];
+  const tabs = ["Overview", "Goggles", "Receive", "Statistics", "Compare", "Settings", "Log"];
   const MAX_LOG_LINES = 500;
   const UNDO_TIMEOUT_MS = 20_000;
 
@@ -463,6 +464,8 @@
     />
   {:else if activeTab === "Goggles"}
     <GogglesPanel {goggles} set={(mod, key, value) => void send({ setGogglesSetting: { mod, key, value } })} />
+  {:else if activeTab === "Receive"}
+    <ReceivePanel />
   {:else if activeTab === "Statistics"}
     <StatisticsPanel {latest} {samples} {running} {pins} bind:pinWindow {pinResults} />
   {:else if activeTab === "Compare"}
